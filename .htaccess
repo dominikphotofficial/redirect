@@ -1,4 +1,4 @@
 RewriteEngine On
 
 RewriteCond %{HTTP_HOST} ^portofolio\.Dominikphotofficial\.lt$ [NC]
-RewriteRule ^(.*)$ https://portfolio.Dominikphotofficial.lt/$1 [R=301,L]
+RewriteRule ^(.*)$ https://link.dominikphotofficial.lt/$1 [R=301,L]
